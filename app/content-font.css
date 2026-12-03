@@ -206,6 +206,9 @@
   }
 
   .sum-copy {
+    left: 14px;
+    right: 14px;
+    width: auto;
     font-size: .86rem;
     line-height: 1.42;
   }
