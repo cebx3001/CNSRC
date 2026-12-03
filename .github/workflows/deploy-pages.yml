@@ -1,5 +1,6 @@
 name: Deploy CNSRC to GitHub Pages
 
+# Manual redeploy trigger — 2026-12-03
 on:
   push:
     branches: [main]
